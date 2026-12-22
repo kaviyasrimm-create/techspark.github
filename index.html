@@ -1,0 +1,60 @@
+Act as a friendly web designer who builds simple pages for beginners.
+
+Create a one-page website for "QuickFix Mobiles", an imaginary mobile
+repair shop.
+
+CONTEXT
+- Purpose: show our services and help customers visit the shop
+- Visitors: students and families nearby
+- Hero line: "Your phone, fixed the same day"
+- Main button: "See Our Services", which scrolls to Services
+- Services: Screen replacement Rs. 1500, Battery change Rs. 800,
+  Charging port repair Rs. 500, Software update Rs. 300
+- Open every day, 10 AM to 8 PM
+
+SECTIONS IN THIS ORDER
+Header with menu, hero, about, services (cards), opening hours,
+FAQs (3 questions that open on click), contact, footer.
+
+INTERACTIVE FEATURE
+Show "Open now" or "Closed" based on the current time.
+
+CODE RULES
+- One file named index.html with basic HTML, CSS and JavaScript.
+  No libraries, frameworks or external files.
+- Use emojis instead of image files.
+- At the top of the CSS, write this block exactly, then use these
+  variables everywhere in the CSS:
+
+/* EDIT ZONE 1: COLOURS AND FONTS */
+:root {
+  --main-color: #1E3A8A;
+  --background-color: #F1F5F9;
+  --accent-color: #C2410C;
+  --text-color: #1F2937;
+  --heading-font: "Trebuchet MS", sans-serif;
+  --body-font: Verdana, sans-serif;
+  --corner: 12px;
+
+  /* EDIT ZONE 2: ANIMATION */
+  --fade-time: 0.8s;
+  --fade-distance: 40px;
+  --hover-time: 0.3s;
+  --hover-lift: -8px;
+}
+
+- At the top of the JavaScript, write this block exactly and use it:
+
+// EDIT ZONE 3: SETTINGS
+const FADE_START = 0.2;
+const OPEN_HOUR = 10;
+const CLOSE_HOUR = 20;
+
+- Animations: sections fade in and move up on scroll, cards lift on
+  hover, and menu clicks scroll smoothly.
+- Buttons use the accent colour with white text.
+- Add a comment before each section, such as <!-- HERO SECTION -->.
+- Must work well on mobile and laptop.
+- Do not invent reviews, clients or facts. For a missing detail,
+  write "Add details here".
+- No login, payment or forms that collect personal data.
